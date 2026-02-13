@@ -1,0 +1,11 @@
+functions-framework
+google-cloud-pubsub
+sqlalchemy
+psycopg[binary]
+cloudevents
+google-cloud-bigquery
+requests
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client

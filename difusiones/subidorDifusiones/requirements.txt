@@ -1,0 +1,7 @@
+functions-framework
+google-cloud-storage
+requests
+SQLAlchemy
+psycopg[binary]
+google-cloud-tasks
+

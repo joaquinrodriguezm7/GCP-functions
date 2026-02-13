@@ -1,0 +1,4 @@
+functions-framework==3.*
+SQLAlchemy==2.*
+psycopg[binary,pool]==3.*
+requests==2.*

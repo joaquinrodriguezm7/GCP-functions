@@ -1,0 +1,11 @@
+# Ignorar archivos temporales y de control de versiones
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.git/
+.gitignore
+
+# Ignorar configuraciones o archivos locales
+application_default_credentials.json
+deploy.sh  # No es necesario subir este archivo al entorno de ejecución

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acuse de Recibo Digital - {{titulo}}</title>
+
+    <style>
+        @page { size: A4; margin: 2cm; }
+
+        body {
+            font-family: 'Helvetica', 'Arial', sans-serif;
+            color: #374151;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+            padding: 1rem;
+        }
+
+        .document-container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        .diffusion-title {
+            color: #980000;
+            font-size: 1.5rem;
+            text-align: center;
+            font-weight: 700;
+            border-bottom: 1px solid #d1d5db;
+            padding-bottom: 0.75rem;
+            margin-bottom: 2rem;
+        }
+
+        .dynamic-text { font-weight: 600; color: #111827; }
+
+        a {
+            color: #1d4ed8;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        a:hover { color: #2563eb; }
+
+        ul { list-style-type: disc; margin-left: 1.5rem; }
+
+        .footer-text {
+            font-size: 12px;
+            color: #4b5563;
+            margin-top: 2rem;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="document-container">
+        <div class="header">
+            <img src="{{logo}}" alt="Logo de la Empresa" style="max-width: 120px; height: auto; margin-bottom: 1rem;"
+                 onerror="this.onerror=null; this.src='https://placehold.co/150x50/F3F4F6/9CA3AF?text=Logo';">
+            <div class="diffusion-title">{{titulo}}</div>
+        </div>
+
+        <p>Yo, <span class="dynamic-text">{{nombre}} {{apellidoPaterno}} {{apellidoMaterno}}</span>.</p>
+        <p>Cédula de identidad N° <span class="dynamic-text">{{rut_participante}}</span>.</p>
+        <p>Cargo <span class="dynamic-text">{{cargo}}</span>.</p>
+        <p>Trabajador de <span class="dynamic-text">{{razonSocial}}</span>, he tomado conocimiento de la  
+           <span class="dynamic-text">{{titulo}}</span>, detallada a continuación:</p>
+
+        <div class="mt-4">{{cuerpo}}</div>
+
+        <p>Contenido en el siguiente <a href="{{link}}" target="_blank">link</a>.</p>
+
+        <div style="margin-top: 2rem;">
+            <p><strong>Relator:</strong></p>
+            <ul>
+                <li>Nombre: {{nombre_relator}}</li>
+                <li>Rut: {{rut_relator}}</li>
+                <li>Cargo: {{cargo_relator}}</li>
+                <li>Fecha: {{fecha_difusion}}</li>
+                <li>Duración: {{duracion}}</li>
+            </ul>
+        </div>
+
+        <p class="footer-text">
+            Este documento será validado mediante Firma Digital de Talana, la cual estará situada en la esquina inferior izquierda,
+            indicando los datos del trabajador y la fecha de toma de conocimiento.
+        </p>
+    </div>
+</body>
+</html>
